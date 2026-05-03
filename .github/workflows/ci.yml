@@ -16,8 +16,13 @@ jobs:
       - name: Descargar codigo
         uses: actions/checkout@v4
 
-      - name: Ver archivos
+      - name: Mostrar archivos
         run: ls
+
+      - name: Ver sistema operativo
+        run: uname -a 
 
       - name: Simular pruebas
         run: echo "Todo funciona correctamente 🚀"
+
+ 
